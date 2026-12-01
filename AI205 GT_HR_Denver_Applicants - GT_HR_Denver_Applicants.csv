@@ -1,0 +1,149 @@
+Applicant_ID,Applied_Date,Role_Applied,Openings_For_Role,Source,Days_To_Screen,Days_Screen_To_Interview,Days_Interview_To_Offer,Days_Offer_To_Decision,Current_Stage,Offer_Extended,Offer_Accepted,Decline_Reason,Offered_Rate,Rate_Basis,Denver_Market_Rate,Proposed_Start_Date,Days_Applied_To_Start,Days_Since_Last_Contact,Days_In_Pipeline,Store
+APP-3058,2026-06-24,Sales Associate,8,Walk-in,2,6,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,96,12,20,Denver-LoHi
+APP-3014,2026-06-23,Assistant Manager,2,Indeed,0,5,7,7,Offer accepted,Y,Y,,52000,annual,54000,2026-09-14,83,2,21,Denver-LoHi
+APP-3031,2026-06-09,Assistant Manager,2,Indeed,,,,,Applied,N,,,52000,annual,54000,2026-09-14,97,35,35,Denver-LoHi
+APP-3051,2026-06-16,Sales Associate,8,LinkedIn,2,5,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,104,21,28,Denver-LoHi
+APP-3041,2026-06-18,Sales Associate,8,Referral,3,4,3,8,Offer declined,Y,N,Pay below expectations,17.5,hourly,19.75,2026-09-28,102,8,26,Denver-LoHi
+APP-3100,2026-06-17,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,103,27,27,Denver-LoHi
+APP-3079,2026-06-27,Sales Associate,8,Referral,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,93,16,17,Denver-LoHi
+APP-3066,2026-06-28,Sales Associate,8,Walk-in,2,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,92,14,16,Denver-LoHi
+APP-3116,2026-06-27,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,93,17,17,Denver-LoHi
+APP-3090,2026-07-11,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,79,3,3,Denver-LoHi
+APP-3092,2026-06-02,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,118,42,42,Denver-LoHi
+APP-3098,2026-07-01,Sales Associate,8,Career fair,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,89,13,13,Denver-LoHi
+APP-3015,2026-06-27,Assistant Manager,2,LinkedIn,3,5,4,4,Offer declined,Y,N,Accepted another offer,52000,annual,54000,2026-09-14,79,1,17,Denver-LoHi
+APP-3065,2026-06-04,Sales Associate,8,Instagram,4,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,116,36,40,Denver-LoHi
+APP-3072,2026-07-08,Sales Associate,8,Indeed,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,82,5,6,Denver-LoHi
+APP-3007,2026-07-02,Store Manager,1,Career fair,,,,,Applied,N,,,68000,annual,72000,2026-08-17,46,12,12,Denver-LoHi
+APP-3134,2026-06-12,Stock Associate,2,Referral,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,108,32,32,Denver-LoHi
+APP-3123,2026-06-14,Stock Associate,2,LinkedIn,1,4,2,5,Offer accepted,Y,Y,,18,hourly,18.5,2026-09-28,106,18,30,Denver-LoHi
+APP-3112,2026-06-17,Sales Associate,8,Career fair,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,103,27,27,Denver-LoHi
+APP-3091,2026-06-22,Sales Associate,8,Indeed,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,98,22,22,Denver-LoHi
+APP-3016,2026-07-03,Assistant Manager,2,LinkedIn,2,4,,,Interviewed,N,,,52000,annual,54000,2026-09-14,73,5,11,Denver-LoHi
+APP-3002,2026-06-18,Store Manager,1,Walk-in,4,4,,,Interviewed,N,,,68000,annual,72000,2026-08-17,60,18,26,Denver-LoHi
+APP-3146,2026-06-24,Visual Merchandiser,1,Referral,,,,,Applied,N,,,22,hourly,22.5,2026-09-28,96,20,20,Denver-LoHi
+APP-3114,2026-06-30,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,90,14,14,Denver-LoHi
+APP-3001,2026-06-02,Store Manager,1,Referral,1,6,3,7,Offer accepted,Y,Y,,68000,annual,72000,2026-08-17,76,25,42,Denver-LoHi
+APP-3064,2026-06-04,Sales Associate,8,Referral,2,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,116,38,40,Denver-LoHi
+APP-3060,2026-07-04,Sales Associate,8,Indeed,4,3,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,86,3,10,Denver-LoHi
+APP-3028,2026-07-09,Assistant Manager,2,Indeed,,,,,Applied,N,,,52000,annual,54000,2026-09-14,67,5,5,Denver-LoHi
+APP-3033,2026-06-13,Assistant Manager,2,Referral,,,,,Applied,N,,,52000,annual,54000,2026-09-14,93,31,31,Denver-LoHi
+APP-3094,2026-06-26,Sales Associate,8,LinkedIn,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,94,18,18,Denver-LoHi
+APP-3045,2026-06-05,Sales Associate,8,Career fair,3,4,3,6,Offer declined,Y,N,Pay below expectations,17.5,hourly,19.75,2026-09-28,115,23,39,Denver-LoHi
+APP-3131,2026-06-14,Stock Associate,2,Referral,2,,,,Screened,N,,,18,hourly,18.5,2026-09-28,106,28,30,Denver-LoHi
+APP-3118,2026-06-25,Sales Associate,8,LinkedIn,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,95,19,19,Denver-LoHi
+APP-3130,2026-06-10,Stock Associate,2,Referral,3,,,,Screened,N,,,18,hourly,18.5,2026-09-28,110,31,34,Denver-LoHi
+APP-3104,2026-06-17,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,103,27,27,Denver-LoHi
+APP-3073,2026-07-01,Sales Associate,8,LinkedIn,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,89,12,13,Denver-LoHi
+APP-3057,2026-06-04,Sales Associate,8,Referral,0,3,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,116,37,40,Denver-LoHi
+APP-3083,2026-06-12,Sales Associate,8,Instagram,0,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,108,32,32,Denver-LoHi
+APP-3004,2026-06-05,Store Manager,1,Walk-in,2,,,,Screened,N,,,68000,annual,72000,2026-08-17,73,37,39,Denver-LoHi
+APP-3081,2026-06-24,Sales Associate,8,Instagram,0,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,96,20,20,Denver-LoHi
+APP-3102,2026-07-12,Sales Associate,8,LinkedIn,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,78,2,2,Denver-LoHi
+APP-3059,2026-06-21,Sales Associate,8,Career fair,4,5,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,99,14,23,Denver-LoHi
+APP-3018,2026-06-17,Assistant Manager,2,Instagram,2,6,,,Interviewed,N,,,52000,annual,54000,2026-09-14,89,19,27,Denver-LoHi
+APP-3110,2026-06-25,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,95,19,19,Denver-LoHi
+APP-3054,2026-07-04,Sales Associate,8,Referral,2,3,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,86,5,10,Denver-LoHi
+APP-3089,2026-06-17,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,103,27,27,Denver-LoHi
+APP-3011,2026-06-06,Store Manager,1,Walk-in,,,,,Applied,N,,,68000,annual,72000,2026-08-17,72,38,38,Denver-LoHi
+APP-3029,2026-06-29,Assistant Manager,2,Instagram,,,,,Applied,N,,,52000,annual,54000,2026-09-14,77,15,15,Denver-LoHi
+APP-3067,2026-07-10,Sales Associate,8,Career fair,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,80,3,4,Denver-LoHi
+APP-3125,2026-07-04,Stock Associate,2,LinkedIn,2,9,,,Interviewed,N,,,18,hourly,18.5,2026-09-28,86,0,10,Denver-LoHi
+APP-3093,2026-06-15,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,105,29,29,Denver-LoHi
+APP-3088,2026-07-03,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,87,11,11,Denver-LoHi
+APP-3115,2026-06-18,Sales Associate,8,Career fair,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,102,26,26,Denver-LoHi
+APP-3097,2026-06-15,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,105,29,29,Denver-LoHi
+APP-3040,2026-07-08,Sales Associate,8,Walk-in,1,3,6,9,Offer declined,Y,N,Pay below expectations,17.5,hourly,19.75,2026-09-28,82,0,6,Denver-LoHi
+APP-3124,2026-06-24,Stock Associate,2,Referral,4,5,7,9,Offer declined,Y,N,Accepted another offer,18,hourly,18.5,2026-09-28,96,0,20,Denver-LoHi
+APP-3076,2026-06-06,Sales Associate,8,Career fair,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,114,37,38,Denver-LoHi
+APP-3050,2026-06-23,Sales Associate,8,LinkedIn,2,8,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,97,11,21,Denver-LoHi
+APP-3133,2026-06-18,Stock Associate,2,Referral,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,102,26,26,Denver-LoHi
+APP-3106,2026-06-20,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,100,24,24,Denver-LoHi
+APP-3121,2026-06-29,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,91,15,15,Denver-LoHi
+APP-3038,2026-06-14,Sales Associate,8,Walk-in,4,5,7,4,Offer declined,Y,N,Pay below expectations,17.5,hourly,19.75,2026-09-28,106,10,30,Denver-LoHi
+APP-3129,2026-06-03,Stock Associate,2,Instagram,0,,,,Screened,N,,,18,hourly,18.5,2026-09-28,117,41,41,Denver-LoHi
+APP-3101,2026-06-19,Sales Associate,8,Career fair,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,101,25,25,Denver-LoHi
+APP-3037,2026-06-06,Sales Associate,8,Walk-in,1,6,6,4,Offer declined,Y,N,Start date too far out,17.5,hourly,19.75,2026-09-28,114,21,38,Denver-LoHi
+APP-3025,2026-06-17,Assistant Manager,2,Career fair,,,,,Applied,N,,,52000,annual,54000,2026-09-14,89,27,27,Denver-LoHi
+APP-3032,2026-06-04,Assistant Manager,2,Career fair,,,,,Applied,N,,,52000,annual,54000,2026-09-14,102,40,40,Denver-LoHi
+APP-3099,2026-06-11,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,109,33,33,Denver-LoHi
+APP-3086,2026-06-05,Sales Associate,8,LinkedIn,2,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,115,37,39,Denver-LoHi
+APP-3027,2026-06-12,Assistant Manager,2,Walk-in,,,,,Applied,N,,,52000,annual,54000,2026-09-14,94,32,32,Denver-LoHi
+APP-3068,2026-07-11,Sales Associate,8,LinkedIn,4,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,79,0,3,Denver-LoHi
+APP-3126,2026-06-25,Stock Associate,2,Indeed,2,4,,,Interviewed,N,,,18,hourly,18.5,2026-09-28,95,13,19,Denver-LoHi
+APP-3021,2026-06-06,Assistant Manager,2,Career fair,4,,,,Screened,N,,,52000,annual,54000,2026-09-14,100,34,38,Denver-LoHi
+APP-3039,2026-07-11,Sales Associate,8,Walk-in,1,8,7,9,Offer declined,Y,N,Start date too far out,17.5,hourly,19.75,2026-09-28,79,0,3,Denver-LoHi
+APP-3132,2026-06-04,Stock Associate,2,Indeed,4,,,,Screened,N,,,18,hourly,18.5,2026-09-28,116,36,40,Denver-LoHi
+APP-3022,2026-06-10,Assistant Manager,2,Walk-in,3,,,,Screened,N,,,52000,annual,54000,2026-09-14,96,31,34,Denver-LoHi
+APP-3103,2026-07-12,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,78,2,2,Denver-LoHi
+APP-3128,2026-06-07,Stock Associate,2,LinkedIn,1,,,,Screened,N,,,18,hourly,18.5,2026-09-28,113,36,37,Denver-LoHi
+APP-3147,2026-07-01,Visual Merchandiser,1,Instagram,,,,,Applied,N,,,22,hourly,22.5,2026-09-28,89,13,13,Denver-LoHi
+APP-3061,2026-06-24,Sales Associate,8,Instagram,2,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,96,18,20,Denver-LoHi
+APP-3117,2026-06-16,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,104,28,28,Denver-LoHi
+APP-3030,2026-06-12,Assistant Manager,2,Career fair,,,,,Applied,N,,,52000,annual,54000,2026-09-14,94,32,32,Denver-LoHi
+APP-3145,2026-06-20,Visual Merchandiser,1,Walk-in,,,,,Applied,N,,,22,hourly,22.5,2026-09-28,100,24,24,Denver-LoHi
+APP-3113,2026-06-11,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,109,33,33,Denver-LoHi
+APP-3042,2026-06-10,Sales Associate,8,Referral,2,5,2,4,Offer declined,Y,N,Pay below expectations,17.5,hourly,19.75,2026-09-28,110,21,34,Denver-LoHi
+APP-3095,2026-06-25,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,95,19,19,Denver-LoHi
+APP-3035,2026-07-10,Sales Associate,8,Indeed,3,3,6,8,Offer accepted,Y,Y,,17.5,hourly,19.75,2026-09-28,80,0,4,Denver-LoHi
+APP-3080,2026-06-23,Sales Associate,8,Instagram,4,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,97,17,21,Denver-LoHi
+APP-3055,2026-06-24,Sales Associate,8,Indeed,2,5,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,96,13,20,Denver-LoHi
+APP-3023,2026-06-18,Assistant Manager,2,Instagram,2,,,,Screened,N,,,52000,annual,54000,2026-09-14,88,24,26,Denver-LoHi
+APP-3053,2026-06-02,Sales Associate,8,LinkedIn,2,5,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,118,35,42,Denver-LoHi
+APP-3144,2026-06-07,Visual Merchandiser,1,Instagram,1,,,,Screened,N,,,22,hourly,22.5,2026-09-28,113,36,37,Denver-LoHi
+APP-3052,2026-06-16,Sales Associate,8,Walk-in,1,4,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,104,23,28,Denver-LoHi
+APP-3024,2026-07-04,Assistant Manager,2,Career fair,1,,,,Screened,N,,,52000,annual,54000,2026-09-14,72,9,10,Denver-LoHi
+APP-3034,2026-06-02,Assistant Manager,2,Career fair,,,,,Applied,N,,,52000,annual,54000,2026-09-14,104,42,42,Denver-LoHi
+APP-3062,2026-07-10,Sales Associate,8,LinkedIn,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,80,3,4,Denver-LoHi
+APP-3026,2026-06-16,Assistant Manager,2,Walk-in,,,,,Applied,N,,,52000,annual,54000,2026-09-14,90,28,28,Denver-LoHi
+APP-3148,2026-06-14,Visual Merchandiser,1,LinkedIn,,,,,Applied,N,,,22,hourly,22.5,2026-09-28,106,30,30,Denver-LoHi
+APP-3111,2026-07-05,Sales Associate,8,Referral,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,85,9,9,Denver-LoHi
+APP-3141,2026-06-02,Visual Merchandiser,1,Referral,1,7,5,3,Offer accepted,Y,Y,,22,hourly,22.5,2026-09-28,118,26,42,Denver-LoHi
+APP-3078,2026-06-13,Sales Associate,8,Walk-in,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,107,30,31,Denver-LoHi
+APP-3044,2026-06-16,Sales Associate,8,Indeed,3,4,3,3,Offer declined,Y,N,Accepted another offer,17.5,hourly,19.75,2026-09-28,104,15,28,Denver-LoHi
+APP-3056,2026-07-07,Sales Associate,8,Referral,1,8,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,83,0,7,Denver-LoHi
+APP-3049,2026-06-09,Sales Associate,8,Referral,2,6,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,111,27,35,Denver-LoHi
+APP-3071,2026-07-04,Sales Associate,8,Walk-in,3,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,86,7,10,Denver-LoHi
+APP-3082,2026-07-10,Sales Associate,8,Referral,4,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,80,0,4,Denver-LoHi
+APP-3109,2026-06-21,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,99,23,23,Denver-LoHi
+APP-3036,2026-07-07,Sales Associate,8,LinkedIn,2,8,4,6,Offer accepted,Y,Y,,17.5,hourly,19.75,2026-09-28,83,0,7,Denver-LoHi
+APP-3020,2026-06-24,Assistant Manager,2,Referral,1,,,,Screened,N,,,52000,annual,54000,2026-09-14,82,19,20,Denver-LoHi
+APP-3019,2026-06-29,Assistant Manager,2,Indeed,2,,,,Screened,N,,,52000,annual,54000,2026-09-14,77,13,15,Denver-LoHi
+APP-3008,2026-06-27,Store Manager,1,Referral,,,,,Applied,N,,,68000,annual,72000,2026-08-17,51,17,17,Denver-LoHi
+APP-3043,2026-06-05,Sales Associate,8,Referral,2,8,5,7,Offer declined,Y,N,Start date too far out,17.5,hourly,19.75,2026-09-28,115,17,39,Denver-LoHi
+APP-3013,2026-06-15,Assistant Manager,2,Career fair,1,4,3,5,Offer accepted,Y,Y,,52000,annual,54000,2026-09-14,91,16,29,Denver-LoHi
+APP-3063,2026-07-08,Sales Associate,8,Referral,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,82,5,6,Denver-LoHi
+APP-3139,2026-07-05,Stock Associate,2,Instagram,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,85,9,9,Denver-LoHi
+APP-3084,2026-06-18,Sales Associate,8,LinkedIn,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,102,25,26,Denver-LoHi
+APP-3142,2026-06-12,Visual Merchandiser,1,Career fair,1,5,,,Interviewed,N,,,22,hourly,22.5,2026-09-28,108,26,32,Denver-LoHi
+APP-3077,2026-06-18,Sales Associate,8,LinkedIn,2,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,102,24,26,Denver-LoHi
+APP-3096,2026-06-12,Sales Associate,8,Career fair,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,108,32,32,Denver-LoHi
+APP-3017,2026-06-12,Assistant Manager,2,LinkedIn,1,3,,,Interviewed,N,,,52000,annual,54000,2026-09-14,94,28,32,Denver-LoHi
+APP-3105,2026-07-03,Sales Associate,8,LinkedIn,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,87,11,11,Denver-LoHi
+APP-3046,2026-06-12,Sales Associate,8,Indeed,0,9,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,108,23,32,Denver-LoHi
+APP-3108,2026-07-03,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,87,11,11,Denver-LoHi
+APP-3120,2026-07-04,Sales Associate,8,Instagram,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,86,10,10,Denver-LoHi
+APP-3075,2026-06-09,Sales Associate,8,Career fair,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,111,34,35,Denver-LoHi
+APP-3127,2026-06-22,Stock Associate,2,Instagram,1,6,,,Interviewed,N,,,18,hourly,18.5,2026-09-28,98,15,22,Denver-LoHi
+APP-3119,2026-06-07,Sales Associate,8,Indeed,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,113,37,37,Denver-LoHi
+APP-3003,2026-06-30,Store Manager,1,Instagram,2,7,,,Interviewed,N,,,68000,annual,72000,2026-08-17,48,5,14,Denver-LoHi
+APP-3010,2026-06-19,Store Manager,1,Indeed,,,,,Applied,N,,,68000,annual,72000,2026-08-17,59,25,25,Denver-LoHi
+APP-3074,2026-06-01,Sales Associate,8,Walk-in,0,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,119,43,43,Denver-LoHi
+APP-3009,2026-06-02,Store Manager,1,Career fair,,,,,Applied,N,,,68000,annual,72000,2026-08-17,76,42,42,Denver-LoHi
+APP-3085,2026-07-07,Sales Associate,8,LinkedIn,1,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,83,6,7,Denver-LoHi
+APP-3070,2026-07-02,Sales Associate,8,LinkedIn,3,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,88,9,12,Denver-LoHi
+APP-3006,2026-06-17,Store Manager,1,Walk-in,1,,,,Screened,N,,,68000,annual,72000,2026-08-17,61,26,27,Denver-LoHi
+APP-3048,2026-07-04,Sales Associate,8,LinkedIn,1,7,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,86,2,10,Denver-LoHi
+APP-3140,2026-07-04,Stock Associate,2,Career fair,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,86,10,10,Denver-LoHi
+APP-3138,2026-06-21,Stock Associate,2,Referral,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,99,23,23,Denver-LoHi
+APP-3005,2026-06-01,Store Manager,1,LinkedIn,3,,,,Screened,N,,,68000,annual,72000,2026-08-17,77,40,43,Denver-LoHi
+APP-3047,2026-07-09,Sales Associate,8,Instagram,2,3,,,Interviewed,N,,,17.5,hourly,19.75,2026-09-28,81,0,5,Denver-LoHi
+APP-3136,2026-06-23,Stock Associate,2,LinkedIn,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,97,21,21,Denver-LoHi
+APP-3135,2026-07-07,Stock Associate,2,Instagram,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,83,7,7,Denver-LoHi
+APP-3107,2026-06-07,Sales Associate,8,LinkedIn,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,113,37,37,Denver-LoHi
+APP-3122,2026-06-30,Sales Associate,8,Walk-in,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,90,14,14,Denver-LoHi
+APP-3087,2026-07-10,Sales Associate,8,Indeed,,,,,Applied,N,,,17.5,hourly,19.75,2026-09-28,80,4,4,Denver-LoHi
+APP-3137,2026-06-21,Stock Associate,2,Walk-in,,,,,Applied,N,,,18,hourly,18.5,2026-09-28,99,23,23,Denver-LoHi
+APP-3012,2026-06-01,Store Manager,1,Instagram,,,,,Applied,N,,,68000,annual,72000,2026-08-17,77,43,43,Denver-LoHi
+APP-3069,2026-07-03,Sales Associate,8,Indeed,4,,,,Screened,N,,,17.5,hourly,19.75,2026-09-28,87,7,11,Denver-LoHi
+APP-3143,2026-06-27,Visual Merchandiser,1,Referral,1,,,,Screened,N,,,22,hourly,22.5,2026-09-28,93,16,17,Denver-LoHi
